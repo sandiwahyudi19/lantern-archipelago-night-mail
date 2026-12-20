@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Lantern Archipelago — Night Mail Run</title>
+<style>
+  html, body { margin:0; padding:0; height:100%; background:#071426; overflow:hidden;
+    font-family:"Trebuchet MS","Segoe UI",Verdana,sans-serif; }
+  #wrap { position:fixed; inset:0; }
+  canvas { display:block; width:100%; height:100%; touch-action:none; cursor:crosshair; }
+  #fallback { color:#ffe9b8; padding:2em; display:none; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="sky"></canvas></div>
+<div id="fallback">This flight needs a browser with canvas support.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
